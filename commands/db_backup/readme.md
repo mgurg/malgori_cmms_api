@@ -70,4 +70,4 @@ python3 manage_postgres_db.py --configfile sample.config --action restore --date
 
 ## License
 
-MIT; see [`LICENSE`](./LICENSE)
+MIT; see [`LICENSE`](../../LICENSE)
